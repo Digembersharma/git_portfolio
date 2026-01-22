@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+<title>Digember Sharma | Portfolio</title>
+
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/animate.css">
+<link rel="stylesheet" href="css/font-awesome.min.css">
+<link rel="stylesheet" href="css/templatemo-style.css">
+
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,700" rel="stylesheet">
+
+<style>
+/* --------- General Styling --------- */
+body {
+    background: #ffffff;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 300;
+    margin:0;
+    padding:0;
+}
+h1,h2,h3,h4,h5,h6 { font-weight:300; margin:0; padding:0; }
+p { color:#888; font-size:16px; line-height:28px; }
+
+/* --------- Navbar --------- */
+.custom-navbar { background-color: #ffffff; }
+.custom-navbar .navbar-brand { font-weight:bold; font-size:24px; color:#333; }
+.custom-navbar .nav li a { color:#666; text-transform:uppercase; }
+
+/* --------- Sections --------- */
+.parallax-section { padding:80px 0; position:relative; }
+.color-white { color:#ffffff; }
+.color-yellow { color:#E3AE57; }
+.bg-yellow { background:#E3AE57; }
+.bg-dark { background:#161616; }
+
+/* --------- Home Section --------- */
+#home .home-img { 
+    background: url('images/my_photo.jpg') no-repeat center center; 
+    background-size: cover;
+    width:100%; height:100vh;
+}
+#home .home-thumb { display:flex; align-items:center; height:100vh; padding:0 45px; }
+
+/* --------- About Section --------- */
+.about-img { background: url('images/about-img.jpg') no-repeat center center; background-size:cover; }
+.progress { background:#fff; border-radius:0; height:2px; margin-bottom:15px; }
+.progress-bar-primary { background:#232B2B; }
+
+/* Bold About sentence */
+.about-bold {
+    font-weight: bold;      /* Makes text bold */
+    font-size: 18px;        /* Slightly bigger font */
+    color: #232B2B;         /* Dark color for better readability */
+    line-height: 30px;      /* Nice spacing */
+}
+
+/* --------- Certifications Section --------- */
+#certifications {
+    background:#E9724C;
+    padding:80px 0;
+    text-align:center;
+}
+
+#certifications h1, #certifications p { color:#fff; }
+
+#certifications .cert-row {
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.cert-card {
+    flex:0 1 250px;
+    background:#ffffff;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    transition: transform 0.3s;
+}
+
+.cert-card img {
+    width:100px;
+    margin-bottom:15px;
+}
+
+.cert-card h3 {
+    font-size:16px;
+    margin-bottom:10px;
+    color:#232B2B;
+}
+
+.cert-card a {
+    color:#1E90FF;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.cert-card:hover {
+    transform: translateY(-5px);
+}
+
+/* --------- Contact Section --------- */
+#contact { background:#E3AE57; text-align:center; padding:80px 0; }
+#contact a { color:#161616; text-decoration:none; font-weight:bold; }
+
+/* --------- Footer --------- */
+footer { background:#232B2B; color:#fff; text-align:center; padding:40px 0; }
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar navbar-fixed-top custom-navbar">
+  <div class="container">
+    <div class="navbar-header">
+      <a href="#home" class="navbar-brand">Digember</a>
+    </div>
+    <div class="collapse navbar-collapse">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- HOME -->
+<section id="home" class="parallax-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <div class="home-img"></div>
+      </div>
+      <div class="col-md-6">
+        <div class="home-thumb">
+          <div>
+            <h4>Welcome to my portfolio</h4>
+            <h1>Hello, I am <strong>Digember Sharma</strong><br>Computer Science Engineer</h1>
+            <p>B.Tech Computer Science student at GLA University with skills in full-stack development, SQL, and problem solving.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="parallax-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h1>About Me</h1>
+        <p class="color-yellow">Full Stack Developer | Java</p>
+        <p class="about-bold">I enjoy building scalable web applications and solving real-world problems.</p>
+      </div>
+      <div class="col-md-6 about-img"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="parallax-section">
+  <div class="container">
+    <h1 class="text-center color-white">Experience</h1>
+    <div class="row" style="margin-top:30px;">
+      <div class="col-md-4">
+        <div class="cert-card">
+          <h3>Trainee – JOVAC, GLA University</h3>
+          <small>2024</small>
+          <p>Learned HTML, CSS, JS with hands-on projects.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="cert-card">
+          <h3>JavaScript Expense Tracker</h3>
+          <small>Individual Project</small>
+          <p>Client-side expense tracker with localStorage.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="cert-card">
+          <h3>LMS Full Stack Project</h3>
+          <small>Group Project</small>
+          <p>Built using React, Node, Express, MongoDB, Stripe payments.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="parallax-section">
+  <div class="container">
+    <h1 class="text-center color-white">Education</h1>
+    <div class="row" style="margin-top:30px;">
+      <div class="col-md-6">
+        <div class="cert-card">
+          <h3>B.Tech CSE</h3>
+          <small>2022 – 2026</small>
+          <p>GLA University, Mathura | CPI: 6.83</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="cert-card">
+          <h3>Class XII</h3>
+          <small>2020 – 2021</small>
+          <p>St. CR Convent School, Palwal</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <h1>Certifications</h1>
+    <p>My achievements and online certifications</p>
+    <div class="cert-row">
+      <!-- Certification 1 -->
+      <div class="cert-card">
+        <img src="images/dummy1.jpg" alt="Certification Image">
+        <h3>Problem Solving</h3>
+        <a href="https://www.hackerrank.com/certificates/iframe/256bf7365cfd" target="_blank">Link ⇗</a>
+      </div>
+      <!-- Certification 2 -->
+      <div class="cert-card">
+        <img src="images/dummy2.jpg" alt="Certification Image">
+        <h3>SQL Queries</h3>
+        <a href="https://www.hackerrank.com/certificates/iframe/256bf7365cfd" target="_blank">Link ⇗</a>
+      </div>
+      <!-- Certification 3 -->
+      <div class="cert-card">
+        <img src="images/dummy3.jpg" alt="Certification Image">
+        <h3>Data Structures</h3>
+        <a href="#" target="_blank">Link ⇗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h1>Contact Me</h1>
+  <p>Phone: 72066 90983 | Email: <a href="mailto:sharmadigember35@gmail.com">sharmadigember35@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/digember-sharma26/" target="_blank">linkedin.com/in/digember-sharma26</a></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Digember Sharma</p>
+</footer>
+
+<script src="js/jquery.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.parallax.js"></script>
+<script src="js/smoothscroll.js"></script>
+<script src="js/wow.min.js"></script>
+<script src="js/custom.js"></script>
+
+</body>
+</html>
